@@ -52,3 +52,21 @@ Cette structure permet de traiter efficacement les trois cas de réduction (subs
 1. Ouvrez un terminal dans le répertoire `DECISION` :
    ```bash
    cd DECISION
+   ```
+
+2. Lancez le programme principal :
+   ```bash
+   python3 main.py
+   ```
+
+3. Choisissez l'un des 3 modes proposés :
+   * **Choix 1 — Tests unitaires :** Exécute tout ou partie de la suite de tests (`fonctions_tests.py`).
+   * **Choix 2 — Formule prédéfinie :** Lance la procédure de décision sur une formule d'exemple avec affichage détaillé des étapes.
+   * **Choix 3 — Saisie interactive :** Permet de construire sa propre formule logique étape par étape (constantes, comparaisons, négations, opérateurs booléens, quantificateurs) avant d'en décider la validité.
+
+---
+
+## Auteurs
+
+* **Valentin Dalla-Costa**
+* **Baptiste Elissalde**
